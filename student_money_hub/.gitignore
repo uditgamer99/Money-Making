@@ -1,0 +1,21 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# Firebase
+firebase_options.dart
+
+# Platform build artifacts
+android/.gradle/
+ios/Pods/
+ios/.symlinks/
